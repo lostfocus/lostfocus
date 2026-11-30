@@ -5,6 +5,7 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 --- 
 
 <!-- POST-LIST:START -->
+- [2026-W47 and W48: Search](https://lostfocus.de/2026/11/29/2026-w47-and-w48-search/)
 - [last.fm API](https://lostfocus.de/2026/11/18/last-fm-api/)
 - [Still burning](https://lostfocus.de/2026/11/18/still-burning/)
 - [Content](https://lostfocus.de/2026/11/17/content/)
@@ -14,7 +15,6 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 - [Scientists Made Monkeys Watch Minions to Study Their Brains](https://www.404media.co/scientists-made-monkeys-watch-minions-to-study-their-brains/)
 - [Underworld Live at EDC Las Vegas 2026 &lpar;Official Full Set&rpar;](https://www.youtube.com/watch?v=4wzyC3J6-NU)
 - [Over The Hill Is Also A Game For Drivers, Not Racers](https://aftermath.site/over-the-hill-is-also-a-game-for-drivers-not-racers/)
-- [James Acaster Tribute Act Craig Simons Talks Being Mistaken for the Real James Acaster &lpar;Extended&rpar;](https://www.youtube.com/watch?v=29n12lidtSo)
 <!-- POST-LIST:END -->
 
 <!--
