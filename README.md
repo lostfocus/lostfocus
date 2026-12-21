@@ -5,6 +5,7 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 --- 
 
 <!-- POST-LIST:START -->
+- [2026-W51: The Three Hos](https://lostfocus.de/2026/12/20/2026-w51-the-three-hos/)
 - [Thailand says goodbye to Queen Sirikit – in pictures](https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures)
 - [Internet Friends](https://xkcd.com/3338/)
 - [THE 50 BEST SONGS OF 2026](https://www.nme.com/lists/end-of-year/best-songs-2026-3978405)
@@ -14,7 +15,6 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 - [2026-W47 and W48: Search](https://lostfocus.de/2026/11/29/2026-w47-and-w48-search/)
 - [last.fm API](https://lostfocus.de/2026/11/18/last-fm-api/)
 - [Still burning](https://lostfocus.de/2026/11/18/still-burning/)
-- [Content](https://lostfocus.de/2026/11/17/content/)
 <!-- POST-LIST:END -->
 
 <!--
