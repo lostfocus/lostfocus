@@ -5,6 +5,7 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 --- 
 
 <!-- POST-LIST:START -->
+- [Mind Enterprises FULL Live Set @ Electric Castle 2026 | A Little Disco Time Travel](https://www.youtube.com/watch?v=_VuDlsHs0_s)
 - [2026-W51: The Three Hos](https://lostfocus.de/2026/12/20/2026-w51-the-three-hos/)
 - [Thailand says goodbye to Queen Sirikit – in pictures](https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures)
 - [Internet Friends](https://xkcd.com/3338/)
@@ -14,7 +15,6 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 - [Private-ish posts](https://lostfocus.de/2026/12/01/private-ish-posts/)
 - [2026-W47 and W48: Search](https://lostfocus.de/2026/11/29/2026-w47-and-w48-search/)
 - [last.fm API](https://lostfocus.de/2026/11/18/last-fm-api/)
-- [Still burning](https://lostfocus.de/2026/11/18/still-burning/)
 <!-- POST-LIST:END -->
 
 <!--
