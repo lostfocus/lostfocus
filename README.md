@@ -5,6 +5,7 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 --- 
 
 <!-- POST-LIST:START -->
+- [2026-W52: tbd](https://lostfocus.de/2026/12/27/2026-w52-tbd/)
 - [The OXO Rapid Brewer](https://www.youtube.com/watch?v=-TBz5sokkoI)
 - [Mind Enterprises FULL Live Set @ Electric Castle 2026 | A Little Disco Time Travel](https://www.youtube.com/watch?v=_VuDlsHs0_s)
 - [2026-W51: The Three Hos](https://lostfocus.de/2026/12/20/2026-w51-the-three-hos/)
@@ -14,7 +15,6 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 - [2026-W50: Desaturated](https://lostfocus.de/2026/12/13/2026-w50-desaturated/)
 - [2026-W49: Rice and Fall](https://lostfocus.de/2026/12/06/2026-w49-rice-and-fall/)
 - [Private-ish posts](https://lostfocus.de/2026/12/01/private-ish-posts/)
-- [2026-W47 and W48: Search](https://lostfocus.de/2026/11/29/2026-w47-and-w48-search/)
 <!-- POST-LIST:END -->
 
 <!--
