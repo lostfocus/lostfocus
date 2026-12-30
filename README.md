@@ -5,6 +5,7 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 --- 
 
 <!-- POST-LIST:START -->
+- [The recovery of the Morris Worm&#39;s original source code, after 38 years — Stratosphere Laboratory](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 - [2026-W52: tbd](https://lostfocus.de/2026/12/27/2026-w52-tbd/)
 - [The OXO Rapid Brewer](https://www.youtube.com/watch?v=-TBz5sokkoI)
 - [Mind Enterprises FULL Live Set @ Electric Castle 2026 | A Little Disco Time Travel](https://www.youtube.com/watch?v=_VuDlsHs0_s)
@@ -14,7 +15,6 @@ I _really_ should clean out my repos, shouldn't I? Looks all a bit old and dusty
 - [THE 50 BEST SONGS OF 2026](https://www.nme.com/lists/end-of-year/best-songs-2026-3978405)
 - [2026-W50: Desaturated](https://lostfocus.de/2026/12/13/2026-w50-desaturated/)
 - [2026-W49: Rice and Fall](https://lostfocus.de/2026/12/06/2026-w49-rice-and-fall/)
-- [Private-ish posts](https://lostfocus.de/2026/12/01/private-ish-posts/)
 <!-- POST-LIST:END -->
 
 <!--
